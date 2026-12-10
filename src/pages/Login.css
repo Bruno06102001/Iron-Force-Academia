@@ -1,0 +1,93 @@
+.pagina-login {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(rgba(9, 13, 22, 0.72), rgba(9, 13, 22, 0.88)), url('/fundo-academia.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 20px;
+}
+
+.formulario-login {
+    background-color: rgba(17, 24, 39, 0.78);
+    backdrop-filter: blur(14px);
+    width: 100%;
+    max-width: 420px;
+    padding: 36px;
+    border-radius: 14px;
+    border: 1px solid rgba(249, 115, 22, 0.45);
+    border-top: 5px solid #f97316;
+    box-shadow: 0 0 40px rgba(249, 115, 22, 0.25);
+}
+
+.formulario-login h1 {
+    color: #ffffff;
+    font-size: 26px;
+    text-align: center;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    text-shadow: 0 0 14px rgba(249, 115, 22, 0.6);
+}
+
+.formulario-login h2 {
+    color: #f97316;
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 28px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.campo-login {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.campo-login label {
+    margin-bottom: 7px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #e5e7eb;
+}
+
+.campo-login input {
+    padding: 13px;
+    background-color: rgba(9, 13, 22, 0.85);
+    color: #ffffff;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.campo-login input:focus {
+    border-color: #f97316;
+    box-shadow: 0 0 12px rgba(249, 115, 22, 0.4);
+}
+
+.botao-entrar {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    background: linear-gradient(135deg, #f97316, #ea580c);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(249, 115, 22, 0.45);
+    transition: 0.3s;
+}
+
+.botao-entrar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 26px rgba(249, 115, 22, 0.7);
+}

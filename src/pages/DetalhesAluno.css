@@ -1,0 +1,58 @@
+.pagina-detalhes-aluno h1 {
+    font-size: 28px;
+    color: #ffffff;
+    margin-bottom: 22px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cartao-detalhes {
+    background: linear-gradient(145deg, #111827, #0d1320);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(249, 115, 22, 0.35);
+    border-left: 6px solid #f97316;
+    max-width: 520px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.cartao-detalhes p {
+    font-size: 17px;
+    margin-bottom: 16px;
+    color: #f3f4f6;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #1f2937;
+}
+
+.cartao-detalhes strong {
+    color: #f97316;
+}
+
+.botoes-detalhes {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.botao-editar-ficha {
+    padding: 12px 22px;
+    background: linear-gradient(135deg, #f97316, #ea580c);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(249, 115, 22, 0.4);
+}
+
+.botao-voltar-ficha {
+    padding: 12px 22px;
+    background-color: #374151;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}

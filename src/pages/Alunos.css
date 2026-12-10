@@ -1,0 +1,88 @@
+.cabecalho-alunos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 26px;
+    gap: 16px;
+}
+
+.cabecalho-alunos h1 {
+    font-size: 28px;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.botao-novo-aluno {
+    background: linear-gradient(135deg, #f97316, #ea580c);
+    color: #ffffff;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(249, 115, 22, 0.4);
+    transition: 0.25s;
+}
+
+.botao-novo-aluno:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 22px rgba(249, 115, 22, 0.65);
+}
+
+.tabela-alunos {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #111827;
+    border: 1px solid rgba(249, 115, 22, 0.25);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.tabela-alunos th,
+.tabela-alunos td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #1f2937;
+    color: #f3f4f6;
+}
+
+.tabela-alunos th {
+    background-color: #0d1320;
+    color: #f97316;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.tabela-alunos tbody tr:hover {
+    background-color: rgba(249, 115, 22, 0.1);
+}
+
+.botao-acao {
+    padding: 8px 13px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 6px;
+    background-color: #16a34a;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.botao-acao:hover {
+    opacity: 0.88;
+    transform: translateY(-1px);
+}
+
+.botao-detalhes {
+    background-color: #2563eb;
+}
+
+.botao-excluir {
+    background-color: #dc2626;
+}

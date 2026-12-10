@@ -1,0 +1,16 @@
+.cabecalho {
+    background: linear-gradient(90deg, #090d16 0%, #111827 50%, #1c1412 100%);
+    color: #ffffff;
+    padding: 20px 32px;
+    border-bottom: 2px solid #f97316;
+    box-shadow: 0 4px 25px rgba(249, 115, 22, 0.2);
+}
+
+.cabecalho h1 {
+    margin: 0;
+    font-size: 25px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-shadow: 0 0 15px rgba(249, 115, 22, 0.65);
+}

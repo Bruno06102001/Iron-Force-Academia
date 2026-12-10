@@ -1,0 +1,70 @@
+.menu-lateral {
+    width: 240px;
+    min-height: calc(100vh - 72px);
+    background-color: #0d1320;
+    border-right: 1px solid rgba(249, 115, 22, 0.2);
+    padding: 26px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.menu-lateral h2 {
+    color: #f97316;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    padding-left: 12px;
+    text-transform: uppercase;
+}
+
+.menu-lateral ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu-lateral li {
+    margin-bottom: 10px;
+}
+
+.link-menu {
+    width: 100%;
+    text-align: left;
+    background-color: transparent;
+    color: #d1d5db;
+    border: 1px solid transparent;
+    padding: 13px 16px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.link-menu:hover {
+    background-color: rgba(249, 115, 22, 0.14);
+    border-color: rgba(249, 115, 22, 0.45);
+    color: #f97316;
+    transform: translateX(4px);
+}
+
+.botao-sair {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background: linear-gradient(135deg, #dc2626, #991b1b);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.botao-sair:hover {
+    box-shadow: 0 0 18px rgba(220, 38, 38, 0.6);
+    transform: translateY(-2px);
+}
